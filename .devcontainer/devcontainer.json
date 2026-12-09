@@ -1,18 +1,11 @@
 {
-	"name": "R Data Science Environment",
-	"build": {
-		"dockerfile": "Dockerfile"
-	},
-	"features": {
-		"ghcr.io/astral-sh/uv:debian": {}
-		},
-	"customizations": {
-		"vscode": {
-			"extensions": [
-				// Add Jupyter and Python vscode extensions
-				"ms-python.python",
-				"ms-python.vscode-pylance"
-			]
-		}
+    "image": "ghcr.io/astral-sh/uv:debian",
+    "customizations": {
+	"vscode": {
+	    "extensions": [
+		"ms-python.python",
+		"ms-python.vscode-pylance"
+	    ]
 	}
+    }
 }
