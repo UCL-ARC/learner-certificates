@@ -124,8 +124,8 @@ def process_csv(args):
         reader = csv.reader(raw)
         next(reader)
         for row in reader:
-            check(len(row) == 6, 'Badly-formatted row in CSV: {0}'.format(row))
-            badge_type, args.params['instructor'], user_id, args.params['name'], email, args.params['date'] = row
+            check(len(row) == 8, 'Badly-formatted row in CSV: {0}'.format(row))
+            badge_type, _,_, args.params['instructor'], args.params['name'], user_id, email, args.params['date'] = row
             if '-' in args.params['date']:
                 d = time.strptime(args.params['date'], '%Y-%m-%d')
                 d = date(*d[:3])
